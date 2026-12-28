@@ -1,0 +1,4 @@
+#pragma once
+// CMakeLists.txt 의 project(VERSION) 에서 만들어진다. 버전은 거기에서만 바꾼다.
+#define DZ_VERSION_NUMBERS @PROJECT_VERSION_MAJOR@,@PROJECT_VERSION_MINOR@,@PROJECT_VERSION_PATCH@,0
+#define DZ_VERSION "@PROJECT_VERSION@"
